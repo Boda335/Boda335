@@ -149,6 +149,20 @@ I'm **Abdallah**, a **Backend Developer** from **Egypt 🇪🇬** focused on **N
 ## ⏱️ This Week I Spent My Time On
 
 <!--START_SECTION:waka-->
+
+```txt
+From: 29 November 2026 - To: 06 December 2026
+
+Total Time: 5 hrs
+
+JavaScript   2 hrs 23 mins         ███████████▒░░░░░░░░░░░░░   45.00 %
+JSON         55 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.30 %
+TypeScript   30 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.45 %
+Bash         28 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.06 %
+Other        17 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.38 %
+CSS          16 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.25 %
+```
+
 <!--END_SECTION:waka-->
 
 ---
@@ -183,6 +197,12 @@ I'm **Abdallah**, a **Backend Developer** from **Egypt 🇪🇬** focused on **N
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
+1. ⬆️ Pushed to [Boda335/robrun_bot](https://github.com/Boda335/robrun_bot) <sub>· Dec 4</sub>
+2. 🌿 Created branch `main` in [Boda335/robrun_bot](https://github.com/Boda335/robrun_bot) <sub>· Dec 4</sub>
+3. ⬆️ Pushed to [Boda335/vinyl-card-image-generator](https://github.com/Boda335/vinyl-card-image-generator) <sub>· Nov 17</sub>
+4. ⬆️ Pushed to [Boda335/quran_radio](https://github.com/Boda335/quran_radio) <sub>· Nov 13</sub>
+5. ⭐ Starred [Boda335/Free-Palestine-Bot](https://github.com/Boda335/Free-Palestine-Bot) <sub>· Nov 14</sub>
+6. ⬆️ Pushed to [Boda335/quran_radio](https://github.com/Boda335/quran_radio) <sub>· Nov 13</sub>
 <!--END_SECTION:activity-->
 
 ---
