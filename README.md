@@ -111,6 +111,59 @@ I'm **Abdallah**, a **Backend Developer** from **Egypt 🇪🇬** focused on **N
 <h3 align="center">📈 My Coding Habits</h3>
 
 <!--START_SECTION:habits-->
+**🐱 My GitHub Data** 
+
+> 📦 290.6 kB Used in GitHub's Storage 
+ > 
+> 🏆 295 Contributions in the Year 2026
+ > 
+> 🚫 Not Opted to Hire
+ > 
+> 📜 29 Public Repositories 
+ > 
+> 🔑 34 Private Repositories 
+ > 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                79 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
+🌆 Daytime                189 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
+🌃 Evening                440 commits         █████████░░░░░░░░░░░░░░░░   36.88 % 
+🌙 Night                  485 commits         ██████████░░░░░░░░░░░░░░░   40.65 % 
+```
+📅 **I'm Most Productive on Tuesday** 
+
+```text
+Monday                   180 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.09 % 
+Tuesday                  185 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
+Wednesday                163 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.66 % 
+Thursday                 149 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.49 % 
+Friday                   185 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
+Saturday                 184 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
+Sunday                   147 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.32 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Africa/Cairo
+```
+
+**I Mostly Code in JavaScript** 
+
+```text
+JavaScript               29 repos            ████████████░░░░░░░░░░░░░   49.15 % 
+TypeScript               22 repos            █████████░░░░░░░░░░░░░░░░   37.29 % 
+Python                   6 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.17 % 
+Blade                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
+HTML                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
+```
+
+
+
+
+ Last Updated on 07/12/2026 19:02:11 UTC
 <!--END_SECTION:habits-->
 
 ## 🧊 Contributions in 3D
