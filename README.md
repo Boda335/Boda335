@@ -149,6 +149,20 @@ I'm **Abdallah**, a **Backend Developer** from **Egypt 🇪🇬** focused on **N
 ## ⏱️ This Week I Spent My Time On
 
 <!--START_SECTION:waka-->
+
+```txt
+From: 29 November 2026 - To: 06 December 2026
+
+Total Time: 5 hrs
+
+JavaScript   2 hrs 23 mins         ███████████▒░░░░░░░░░░░░░   45.00 %
+JSON         55 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.30 %
+TypeScript   30 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.45 %
+Bash         28 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.06 %
+Other        17 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.38 %
+CSS          16 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.25 %
+```
+
 <!--END_SECTION:waka-->
 
 ---
