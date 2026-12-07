@@ -216,7 +216,7 @@ I'm **Abdallah**, a **Backend Developer** from **Egypt 🇪🇬** focused on **N
 
 <p align="center">
   <a href="https://www.linkedin.com/in/boda3350"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:omar@farghaly.dev"><img src="https://img.shields.io/badge/Email-f22b43?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <a href="mailto:abdoadb04567@gmail.com"><img src="https://img.shields.io/badge/Email-f22b43?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
   <a href="https://discord.com/users/1139143053387509840"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
