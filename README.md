@@ -113,7 +113,7 @@ I'm **Abdallah**, a **Backend Developer** from **Egypt 🇪🇬** focused on **N
 <!--START_SECTION:habits-->
 **🐱 My GitHub Data** 
 
-> 📦 291.1 kB Used in GitHub's Storage 
+> 📦 291.0 kB Used in GitHub's Storage 
  > 
 > 🏆 303 Contributions in the Year 2026
  > 
@@ -163,7 +163,7 @@ HTML                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 21:47:36 UTC
+ Last Updated on 08/12/2026 21:49:09 UTC
 <!--END_SECTION:habits-->
 
 ## 🧊 Contributions in 3D
