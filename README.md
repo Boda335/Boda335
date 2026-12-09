@@ -255,7 +255,6 @@ Markdown     28 mins               █▒░░░░░░░░░░░░░
 3. ⭐ Starred [iinyxx/Lutex](https://github.com/iinyxx/Lutex) <sub>· Dec 8</sub>
 4. ⬆️ Pushed to [Boda335/robrun_bot](https://github.com/Boda335/robrun_bot) <sub>· Dec 4</sub>
 5. 🌿 Created branch `main` in [Boda335/robrun_bot](https://github.com/Boda335/robrun_bot) <sub>· Dec 4</sub>
-6. ⬆️ Pushed to [Boda335/vinyl-card-image-generator](https://github.com/Boda335/vinyl-card-image-generator) <sub>· Nov 17</sub>
 <!--END_SECTION:activity-->
 
 ---
