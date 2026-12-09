@@ -252,7 +252,6 @@ Markdown     28 mins               █▒░░░░░░░░░░░░░
 <!--START_SECTION:activity-->
 1. ⬆️ Pushed to [Boda335/robrun_bot](https://github.com/Boda335/robrun_bot) <sub>· Dec 8</sub>
 2. 🍴 Forked [iinyxx/Lutex](https://github.com/iinyxx/Lutex) <sub>· Dec 8</sub>
-3. ⭐ Starred [iinyxx/Lutex](https://github.com/iinyxx/Lutex) <sub>· Dec 8</sub>
 <!--END_SECTION:activity-->
 
 ---
