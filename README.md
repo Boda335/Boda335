@@ -204,16 +204,16 @@ HTML                     1 repo              ░░░░░░░░░░░�
 <!--START_SECTION:waka-->
 
 ```txt
-From: 04 December 2026 - To: 11 December 2026
+From: 05 December 2026 - To: 12 December 2026
 
-Total Time: 7 hrs 21 mins
+Total Time: 6 hrs 17 mins
 
-TypeScript    1 hr 51 mins          ██████▒░░░░░░░░░░░░░░░░░░   25.24 %
-JavaScript    1 hr 16 mins          ████▒░░░░░░░░░░░░░░░░░░░░   17.35 %
-Bash          1 hr 9 mins           ████░░░░░░░░░░░░░░░░░░░░░   15.67 %
-CSS           1 hr 1 min            ███▒░░░░░░░░░░░░░░░░░░░░░   13.90 %
-YAML          42 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.52 %
-Markdown      34 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.87 %
+TypeScript    1 hr 51 mins          ███████▒░░░░░░░░░░░░░░░░░   29.50 %
+CSS           1 hr 1 min            ████░░░░░░░░░░░░░░░░░░░░░   16.25 %
+JavaScript    58 mins               ████░░░░░░░░░░░░░░░░░░░░░   15.41 %
+Bash          47 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   12.70 %
+YAML          42 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   11.13 %
+Markdown      34 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.20 %
 ```
 
 <!--END_SECTION:waka-->
