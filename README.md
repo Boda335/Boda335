@@ -113,34 +113,34 @@ I'm **Abdallah**, a **Backend Developer** from **Egypt 🇪🇬** focused on **N
 <!--START_SECTION:habits-->
 **🐱 My GitHub Data** 
 
-> 📦 292.5 kB Used in GitHub's Storage 
+> 📦 329.6 kB Used in GitHub's Storage 
  > 
-> 🏆 306 Contributions in the Year 2026
+> 🏆 311 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 30 Public Repositories 
+> 📜 31 Public Repositories 
  > 
-> 🔑 34 Private Repositories 
+> 🔑 36 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                79 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.57 % 
-🌆 Daytime                189 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
-🌃 Evening                450 commits         █████████░░░░░░░░░░░░░░░░   37.41 % 
-🌙 Night                  485 commits         ██████████░░░░░░░░░░░░░░░   40.32 % 
+🌞 Morning                79 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.47 % 
+🌆 Daytime                194 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.89 % 
+🌃 Evening                463 commits         █████████░░░░░░░░░░░░░░░░   37.92 % 
+🌙 Night                  485 commits         ██████████░░░░░░░░░░░░░░░   39.72 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   180 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.96 % 
-Tuesday                  194 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
-Wednesday                164 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.63 % 
-Thursday                 149 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.39 % 
-Friday                   185 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.38 % 
-Saturday                 184 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
-Sunday                   147 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
+Monday                   180 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
+Tuesday                  194 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.89 % 
+Wednesday                164 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
+Thursday                 149 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
+Friday                   185 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
+Saturday                 184 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
+Sunday                   165 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
 ```
 
 
@@ -153,17 +153,17 @@ Sunday                   147 commits         ███░░░░░░░░�
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               29 repos            ████████████░░░░░░░░░░░░░   49.15 % 
-TypeScript               22 repos            █████████░░░░░░░░░░░░░░░░   37.29 % 
-Python                   6 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.17 % 
-Blade                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
-HTML                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
+JavaScript               29 repos            ████████████░░░░░░░░░░░░░   46.77 % 
+TypeScript               25 repos            ██████████░░░░░░░░░░░░░░░   40.32 % 
+Python                   6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.68 % 
+Blade                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+HTML                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
 ```
 
 
 
 
- Last Updated on 27/12/2026 07:06:33 UTC
+ Last Updated on 28/12/2026 07:50:37 UTC
 <!--END_SECTION:habits-->
 
 ## 🧊 Contributions in 3D
