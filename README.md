@@ -126,21 +126,21 @@ I'm **Abdallah**, a **Backend Developer** from **Egypt 🇪🇬** focused on **N
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                42 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.88 % 
-🌆 Daytime                177 commits         █████░░░░░░░░░░░░░░░░░░░░   20.58 % 
-🌃 Evening                405 commits         ████████████░░░░░░░░░░░░░   47.09 % 
-🌙 Night                  236 commits         ███████░░░░░░░░░░░░░░░░░░   27.44 % 
+🌞 Morning                80 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.51 % 
+🌆 Daytime                194 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
+🌃 Evening                470 commits         ██████████░░░░░░░░░░░░░░░   38.24 % 
+🌙 Night                  485 commits         ██████████░░░░░░░░░░░░░░░   39.46 % 
 ```
-📅 **I'm Most Productive on Friday** 
+📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   132 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.35 % 
-Tuesday                  81 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.42 % 
-Wednesday                137 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.93 % 
-Thursday                 115 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.37 % 
-Friday                   145 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.86 % 
-Saturday                 121 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
-Sunday                   129 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
+Monday                   181 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.73 % 
+Tuesday                  194 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
+Wednesday                169 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.75 % 
+Thursday                 151 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.29 % 
+Friday                   185 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
+Saturday                 184 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.97 % 
+Sunday                   165 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
 ```
 
 
@@ -153,17 +153,17 @@ Sunday                   129 commits         ████░░░░░░░�
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               29 repos            ████████████░░░░░░░░░░░░░   46.77 % 
-TypeScript               25 repos            ██████████░░░░░░░░░░░░░░░   40.32 % 
-Python                   6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.68 % 
-Blade                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
-HTML                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+JavaScript               29 repos            ████████████░░░░░░░░░░░░░   46.03 % 
+TypeScript               25 repos            ██████████░░░░░░░░░░░░░░░   39.68 % 
+Python                   6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
+CSS                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
+Blade                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
 ```
 
 
 
 
- Last Updated on 31/12/2026 18:02:12 UTC
+ Last Updated on 31/12/2026 18:03:34 UTC
 <!--END_SECTION:habits-->
 
 ## 🧊 Contributions in 3D
