@@ -127,20 +127,20 @@ I'm **Abdallah**, a **Backend Developer** from **Egypt 🇪🇬** focused on **N
 
 ```text
 🌞 Morning                79 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
-🌆 Daytime                189 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.63 % 
-🌃 Evening                456 commits         █████████░░░░░░░░░░░░░░░░   37.72 % 
-🌙 Night                  485 commits         ██████████░░░░░░░░░░░░░░░   40.12 % 
+🌆 Daytime                190 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
+🌃 Evening                456 commits         █████████░░░░░░░░░░░░░░░░   37.69 % 
+🌙 Night                  485 commits         ██████████░░░░░░░░░░░░░░░   40.08 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   180 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.89 % 
-Tuesday                  194 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
-Wednesday                164 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.56 % 
-Thursday                 151 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.49 % 
-Friday                   185 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
-Saturday                 184 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.22 % 
-Sunday                   151 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.49 % 
+Monday                   180 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
+Tuesday                  194 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
+Wednesday                164 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
+Thursday                 151 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
+Friday                   186 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.37 % 
+Saturday                 184 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.21 % 
+Sunday                   151 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
 ```
 
 
@@ -153,17 +153,17 @@ Sunday                   151 commits         ███░░░░░░░░�
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               29 repos            ████████████░░░░░░░░░░░░░   47.54 % 
-TypeScript               23 repos            █████████░░░░░░░░░░░░░░░░   37.70 % 
-Python                   6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.84 % 
-CSS                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
-Blade                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
+JavaScript               29 repos            ████████████░░░░░░░░░░░░░   46.77 % 
+TypeScript               24 repos            ██████████░░░░░░░░░░░░░░░   38.71 % 
+Python                   6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.68 % 
+CSS                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+Blade                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
 ```
 
 
 
 
- Last Updated on 01/01/2027 14:49:50 UTC
+ Last Updated on 01/01/2027 14:51:09 UTC
 <!--END_SECTION:habits-->
 
 ## 🧊 Contributions in 3D
