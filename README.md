@@ -204,16 +204,16 @@ Blade                    1 repo              ░░░░░░░░░░░�
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 December 2026 - To: 31 December 2026
+From: 25 December 2026 - To: 01 January 2027
 
-Total Time: 14 hrs 48 mins
+Total Time: 14 hrs 30 mins
 
-JavaScript   5 hrs 17 mins         ████████▓░░░░░░░░░░░░░░░░   34.66 %
-CSS          3 hrs 5 mins          █████░░░░░░░░░░░░░░░░░░░░   20.24 %
-Bash         1 hr 56 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   12.75 %
-Markdown     1 hr 49 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.02 %
-TypeScript   57 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.33 %
-Git Config   37 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 %
+JavaScript   3 hrs 13 mins         █████▒░░░░░░░░░░░░░░░░░░░   20.67 %
+Bash         2 hrs 58 mins         ████▓░░░░░░░░░░░░░░░░░░░░   19.05 %
+Markdown     2 hrs 3 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   13.21 %
+CSS          2 hrs 2 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   13.07 %
+Git Config   1 hr 24 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.05 %
+TypeScript   1 hr 9 mins           ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 %
 ```
 
 <!--END_SECTION:waka-->
